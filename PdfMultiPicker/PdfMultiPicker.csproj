@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="ApplicationConfiguration.cs" />
+    <Compile Remove="PdfProcesso-10.cs" />
+    <Compile Remove="PdfProcessor-1.cs" />
+    <Compile Remove="PdfProcessor-2.cs" />
+    <Compile Remove="PdfProcessor-3.cs" />
+    <Compile Remove="PdfProcessor-4.cs" />
+    <Compile Remove="PdfProcessor-5.cs" />
+    <Compile Remove="PdfProcessor-6.cs" />
+    <Compile Remove="PdfProcessor-7.cs" />
+    <Compile Remove="PdfProcessor-8.cs" />
+    <Compile Remove="PdfProcessor-9.cs" />
+    <Compile Remove="PdfProcessor-bad.cs" />
+    <Compile Remove="PdfProcessor_border_outermerge.cs" />
+    <Compile Remove="PdfProcessor_fixed.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="itext7" Version="8.0.5" />
+    <PackageReference Include="itext7.bouncy-castle-adapter" Version="8.0.5" />
+  </ItemGroup>
+
+</Project>
